@@ -1,7 +1,7 @@
 <!--
   姓名：刘馨月 | 学号：24001011127 |
-  时间：2026-12-03 | 大模型：DeepSeek-V4.1-Flash
-  说明：麦香面包房首页，banner 轮播、分类入口、新品热销、为你推荐、品牌故事
+  时间：2026-12-10 | 大模型：DeepSeek-V4.1-Flash
+  说明：麦香面包房首页，参考好利来官网版式：大字标、双语导航、跑马灯搜索条、大图轮播、双系列卡片
 -->
 <!DOCTYPE html>
 <html lang="zh-CN">
@@ -13,25 +13,61 @@
   <link rel="stylesheet" href="./css/liu_icons.css">
   <link rel="stylesheet" href="./css/liu_home.css">
 </head>
-<body>
+<body class="liu-home-page">
   <canvas id="liuBgCanvas" class="liu-bg-canvas"></canvas>
 
-  <header class="liu-header" id="liuHeader">
-    <div class="liu-header-inner">
-      <a class="liu-logo" href="./index.html">
-        <span class="liu-logo-badge">
-          <svg class="liu-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="./fonts/liu-icons.svg#liu-icon-bread"></use></svg>
-        </span>
-        <span class="liu-logo-text">麦香面包房</span>
+  <header class="liu-header liu-home-header" id="liuHeader">
+    <div class="liu-header-inner liu-home-header-inner">
+      <a class="liu-home-brand" href="./index.html">
+        <span class="liu-home-brand-en">MAIXIANG</span>
+        <span class="liu-home-brand-cn">麦香面包房</span>
       </a>
-      <nav class="liu-nav-links">
-        <a class="liu-nav-link" href="./index.html">首页</a>
-        <a class="liu-nav-link" href="./list.html">全部产品</a>
-        <a class="liu-nav-link" href="./about.html">烘焙课堂</a>
-        <a class="liu-nav-link" href="./search.html">搜索</a>
-        <a class="liu-nav-link" href="./profile.html">个人中心</a>
+      <nav class="liu-nav-links liu-home-nav">
+        <a class="liu-nav-link liu-home-nav-item" href="./index.html">
+          <span class="liu-home-nav-en">HOME</span>
+          <span class="liu-home-nav-cn">首页</span>
+        </a>
+        <a class="liu-nav-link liu-home-nav-item" href="./list.html">
+          <span class="liu-home-nav-en">PRODUCTS</span>
+          <span class="liu-home-nav-cn">全部产品</span>
+        </a>
+        <a class="liu-nav-link liu-home-nav-item" href="./about.html">
+          <span class="liu-home-nav-en">CLASS</span>
+          <span class="liu-home-nav-cn">烘焙课堂</span>
+        </a>
+        <a class="liu-nav-link liu-home-nav-item" href="./search.html">
+          <span class="liu-home-nav-en">SEARCH</span>
+          <span class="liu-home-nav-cn">搜索</span>
+        </a>
+        <a class="liu-nav-link liu-home-nav-item" href="./profile.html">
+          <span class="liu-home-nav-en">MINE</span>
+          <span class="liu-home-nav-cn">我的</span>
+        </a>
+        <span class="liu-home-nav-item liu-home-nav-static">
+          <span class="liu-home-nav-en">CITY</span>
+          <span class="liu-home-nav-cn">大连市<i class="liu-home-nav-caret"></i></span>
+        </span>
       </nav>
       <div class="liu-header-auth" id="liuHeaderAuth"></div>
+    </div>
+    <div class="liu-home-band">
+      <div class="liu-home-marquee" aria-hidden="true">
+        <div class="liu-home-marquee-track">
+          <span class="liu-home-marquee-group">
+            <span>麦香面包房 *</span><span>MAIXIANG BAKERY *</span><span>麦香面包房 *</span>
+            <span>MAIXIANG BAKERY *</span><span>麦香面包房 *</span><span>MAIXIANG BAKERY *</span>
+          </span>
+          <span class="liu-home-marquee-group">
+            <span>麦香面包房 *</span><span>MAIXIANG BAKERY *</span><span>麦香面包房 *</span>
+            <span>MAIXIANG BAKERY *</span><span>麦香面包房 *</span><span>MAIXIANG BAKERY *</span>
+          </span>
+        </div>
+      </div>
+      <form class="liu-home-search" id="liuHomeSearchForm" action="./search.html" method="get">
+        <svg class="liu-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="./fonts/liu-icons.svg#liu-icon-search"></use></svg>
+        <input class="liu-home-search-input" id="liuHomeSearchInput" type="text" name="kw" placeholder="搜索面包 / 原料 / 口味" autocomplete="off">
+        <button class="liu-home-search-btn" type="submit">搜索</button>
+      </form>
     </div>
   </header>
 
@@ -78,6 +114,27 @@
         <button class="liu-banner-dot" type="button" data-index="1" aria-label="第 2 张"></button>
         <button class="liu-banner-dot" type="button" data-index="2" aria-label="第 3 张"></button>
       </div>
+    </section>
+
+    <section class="liu-home-promo" aria-label="系列推荐">
+      <a class="liu-home-promo-card liu-home-promo-warm" href="./list.html?categoryId=1">
+        <div class="liu-home-promo-text">
+          <p class="liu-home-promo-tag">WEEKLY BAKED · 本周现烤</p>
+          <h2 class="liu-home-promo-title">经典可颂系列</h2>
+          <p class="liu-home-promo-desc">27 层黄油酥皮，低温折叠，出炉即可听见酥脆的声音。</p>
+          <span class="liu-home-promo-more">查看系列 →</span>
+        </div>
+        <img class="liu-home-promo-img" src="./images/product-1.jpg" alt="经典可颂系列">
+      </a>
+      <a class="liu-home-promo-card liu-home-promo-cool" href="./list.html?categoryId=3">
+        <div class="liu-home-promo-text">
+          <p class="liu-home-promo-tag">SOFT &amp; FLUFFY · 绵软拉丝</p>
+          <h2 class="liu-home-promo-title">日式吐司系列</h2>
+          <p class="liu-home-promo-desc">汤种低温发酵，组织细腻拉丝，直接撕着吃也很香。</p>
+          <span class="liu-home-promo-more">查看系列 →</span>
+        </div>
+        <img class="liu-home-promo-img" src="./images/product-4.jpg" alt="日式吐司系列">
+      </a>
     </section>
 
     <section class="liu-home-feature">
