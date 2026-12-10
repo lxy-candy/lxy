@@ -1,238 +1,8 @@
 /*
  * 姓名：刘馨月 | 学号：24001011127 |
- * 时间：2026-12-03 | 大模型：DeepSeek-V4.1-Flash
- * 说明：首页样式，参考好利来官网版式：大字标头部、跑马灯搜索条、大图轮播、双系列卡片
+ * 时间：2026-12-10 | 大模型：DeepSeek-V4.1-Flash
+ * 说明：首页样式，好利来式版式：大图轮播、双系列卡片、承诺条、推荐区与品牌故事
  */
-
-/* ========== 好利来式浅灰底 ========== */
-body.liu-home-page {
-  background: #EFEDE9;
-}
-
-.liu-home-main {
-  padding-top: 176px;
-}
-
-/* ========== 头部：大字标 + 双语导航 ========== */
-.liu-home-header {
-  background: rgba(239, 237, 233, 0.97);
-  border-bottom: 1px solid rgba(27, 27, 27, 0.08);
-}
-
-.liu-home-header-inner {
-  height: 96px;
-  gap: 30px;
-}
-
-.liu-home-brand {
-  display: inline-flex;
-  align-items: baseline;
-  gap: 12px;
-  flex-shrink: 0;
-  color: #1B1B1B;
-  text-decoration: none;
-}
-
-.liu-home-brand-en {
-  font-family: "Helvetica Neue", Arial, "Microsoft YaHei", sans-serif;
-  font-size: 36px;
-  font-weight: 800;
-  line-height: 1;
-  letter-spacing: -1.5px;
-}
-
-.liu-home-brand-cn {
-  font-family: "Songti SC", "STSong", "SimSun", serif;
-  font-size: 26px;
-  font-weight: 700;
-  letter-spacing: 2px;
-}
-
-.liu-home-nav {
-  gap: 28px;
-  margin-left: auto;
-}
-
-.liu-home-header .liu-nav-link {
-  padding: 0;
-  border-radius: 0;
-  background: none;
-  color: #1B1B1B;
-}
-
-.liu-home-header .liu-nav-link:hover {
-  background: none;
-}
-
-.liu-home-header .liu-nav-link.liu-active::after {
-  content: none;
-}
-
-.liu-home-nav-item {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 3px;
-  padding: 4px 0 5px !important;
-  border-bottom: 2px solid transparent;
-  color: #1B1B1B;
-  text-decoration: none;
-  transition: border-color 0.3s ease;
-}
-
-.liu-home-nav-en {
-  color: #1B1B1B;
-  font-size: 11px;
-  letter-spacing: 1.2px;
-}
-
-.liu-home-nav-cn {
-  color: #1B1B1B;
-  font-size: 13.5px;
-  letter-spacing: 1px;
-}
-
-.liu-home-nav-item:hover .liu-home-nav-en,
-.liu-home-nav-item:hover .liu-home-nav-cn {
-  color: #B4763A;
-}
-
-.liu-home-nav-item.liu-active {
-  border-bottom-color: #1B1B1B;
-}
-
-.liu-home-nav-item.liu-active .liu-home-nav-cn {
-  font-weight: 600;
-}
-
-.liu-home-nav-static {
-  cursor: default;
-}
-
-.liu-home-nav-caret {
-  display: inline-block;
-  margin-left: 4px;
-  border-top: 5px solid #1B1B1B;
-  border-right: 4px solid transparent;
-  border-left: 4px solid transparent;
-  vertical-align: middle;
-}
-
-.liu-home-header .liu-header-auth {
-  margin-left: 22px;
-}
-
-.liu-home-header .liu-header-auth .liu-btn {
-  padding: 0 6px;
-  border: none;
-  border-radius: 0;
-  background: transparent;
-  box-shadow: none;
-  color: #1B1B1B;
-  font-size: 13px;
-}
-
-.liu-home-header .liu-header-auth .liu-btn:hover {
-  color: #B4763A;
-  transform: none;
-  box-shadow: none;
-}
-
-.liu-home-header .liu-header-user {
-  font-size: 12.5px;
-  color: #1B1B1B;
-}
-
-/* ========== 跑马灯 + 搜索条 ========== */
-.liu-home-band {
-  display: flex;
-  align-items: center;
-  gap: 34px;
-  width: 1200px;
-  max-width: calc(100% - 40px);
-  height: 56px;
-  margin: 0 auto;
-  border-top: 1px solid rgba(27, 27, 27, 0.16);
-  border-bottom: 1px solid rgba(27, 27, 27, 0.16);
-}
-
-.liu-home-marquee {
-  flex: 1;
-  overflow: hidden;
-}
-
-.liu-home-marquee-track {
-  display: flex;
-  width: max-content;
-  animation: liuMarqueeMove 32s linear infinite;
-}
-
-.liu-home-marquee-group {
-  display: inline-flex;
-  gap: 44px;
-  padding-right: 44px;
-  color: #1B1B1B;
-  font-family: Georgia, "Songti SC", "STSong", serif;
-  font-size: 20px;
-  letter-spacing: 3px;
-  white-space: nowrap;
-}
-
-@keyframes liuMarqueeMove {
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(-50%);
-  }
-}
-
-.liu-home-search {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  width: 340px;
-  padding-left: 20px;
-  border-left: 1px solid rgba(27, 27, 27, 0.16);
-}
-
-.liu-home-search .liu-icon {
-  color: #1B1B1B;
-  font-size: 18px;
-}
-
-.liu-home-search-input {
-  flex: 1;
-  min-width: 0;
-  border: none;
-  background: transparent;
-  color: #1B1B1B;
-  font-family: inherit;
-  font-size: 13.5px;
-  outline: none;
-}
-
-.liu-home-search-input::placeholder {
-  color: #8F8B84;
-}
-
-.liu-home-search-btn {
-  padding: 5px 15px;
-  border: 1px solid #1B1B1B;
-  border-radius: 999px;
-  background: transparent;
-  color: #1B1B1B;
-  font-family: inherit;
-  font-size: 12.5px;
-  cursor: pointer;
-  transition: background 0.3s ease, color 0.3s ease;
-}
-
-.liu-home-search-btn:hover {
-  background: #1B1B1B;
-  color: #FFFFFF;
-}
 
 /* ========== Banner 轮播 ========== */
 .liu-banner {
@@ -265,7 +35,7 @@ body.liu-home-page {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(95deg, rgba(52, 34, 22, 0.78) 0%, rgba(52, 34, 22, 0.4) 45%, rgba(52, 34, 22, 0.05) 75%);
+  background: linear-gradient(95deg, rgba(30, 22, 15, 0.68) 0%, rgba(30, 22, 15, 0.3) 48%, rgba(30, 22, 15, 0.02) 78%);
 }
 
 .liu-banner-content {
@@ -292,11 +62,11 @@ body.liu-home-page {
 .liu-banner-title {
   margin-top: 22px;
   font-family: Georgia, "Songti SC", "STSong", serif;
-  font-size: 44px;
+  font-size: 46px;
   font-weight: 700;
   line-height: 1.32;
   letter-spacing: 1px;
-  text-shadow: 0 6px 20px rgba(40, 24, 14, 0.35);
+  text-shadow: 0 6px 20px rgba(20, 12, 6, 0.35);
 }
 
 .liu-banner-desc {
@@ -316,7 +86,7 @@ body.liu-home-page {
 
 .liu-banner-actions .liu-btn-primary {
   background: #ffffff;
-  color: var(--liu-brown);
+  color: #1B1B1B;
   box-shadow: 0 12px 26px -14px rgba(0, 0, 0, 0.7);
 }
 
@@ -341,7 +111,7 @@ body.liu-home-page {
   height: 46px;
   border: 1px solid rgba(255, 255, 255, 0.5);
   border-radius: 50%;
-  background: rgba(52, 34, 22, 0.28);
+  background: rgba(27, 27, 27, 0.24);
   color: #ffffff;
   font-family: Georgia, serif;
   font-size: 26px;
@@ -352,8 +122,8 @@ body.liu-home-page {
 }
 
 .liu-banner-arrow:hover {
-  background: rgba(217, 142, 72, 0.85);
-  border-color: rgba(217, 142, 72, 0.85);
+  background: rgba(27, 27, 27, 0.72);
+  border-color: rgba(27, 27, 27, 0.72);
 }
 
 .liu-banner-prev {
@@ -425,6 +195,20 @@ body.liu-home-page {
   background: linear-gradient(120deg, #C6E7FA 0%, #8CC9EF 100%);
 }
 
+.liu-home-promo-badge {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  z-index: 3;
+  padding: 6px 15px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.92);
+  color: #2A1C11;
+  font-size: 11.5px;
+  letter-spacing: 1px;
+  box-shadow: 0 6px 14px -10px rgba(0, 0, 0, 0.45);
+}
+
 .liu-home-promo-text {
   position: relative;
   z-index: 2;
@@ -493,7 +277,7 @@ body.liu-home-page {
   padding: 15px 18px;
   border: 1px solid var(--liu-card-border);
   border-radius: 14px;
-  background: rgba(255, 253, 248, 0.8);
+  background: rgba(255, 255, 255, 0.78);
   color: var(--liu-text);
   font-size: 13.5px;
 }
@@ -506,9 +290,9 @@ body.liu-home-page {
 /* ========== 推荐区 ========== */
 .liu-recommend-panel {
   padding: 34px 32px 38px;
-  border: 1px solid rgba(217, 142, 72, 0.28);
+  border: 1px solid rgba(180, 118, 58, 0.26);
   border-radius: 26px;
-  background: linear-gradient(135deg, #F4E7D3 0%, #FBF6EE 62%, #FDF9F2 100%);
+  background: linear-gradient(135deg, #F2E9DC 0%, #F7F3EC 62%, #FDFBF7 100%);
 }
 
 .liu-recommend-panel .liu-section {
@@ -534,7 +318,7 @@ body.liu-home-page {
   aspect-ratio: 4 / 3;
   border-radius: 24px;
   object-fit: cover;
-  box-shadow: 0 22px 44px -26px rgba(80, 50, 25, 0.65);
+  box-shadow: 0 22px 44px -26px rgba(60, 42, 25, 0.6);
 }
 
 .liu-story-badge {
@@ -548,9 +332,9 @@ body.liu-home-page {
   width: 116px;
   height: 116px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--liu-brown), var(--liu-caramel));
+  background: #1B1B1B;
   color: #ffffff;
-  box-shadow: 0 18px 30px -18px rgba(139, 94, 60, 0.9);
+  box-shadow: 0 18px 30px -18px rgba(0, 0, 0, 0.7);
 }
 
 .liu-story-badge strong {
@@ -594,7 +378,7 @@ body.liu-home-page {
 
 .liu-story-stat strong {
   display: block;
-  color: var(--liu-brown);
+  color: var(--liu-text);
   font-family: Georgia, serif;
   font-size: 28px;
 }
@@ -604,21 +388,167 @@ body.liu-home-page {
   font-size: 12.5px;
 }
 
+/* ========== 分隔跑马灯 ========== */
+.liu-home-divider {
+  overflow: hidden;
+  margin-top: 20px;
+  padding: 12px 0;
+  border-top: 1px solid rgba(27, 27, 27, 0.16);
+  border-bottom: 1px solid rgba(27, 27, 27, 0.16);
+}
+
+.liu-home-divider .liu-top-marquee-track {
+  animation-duration: 40s;
+}
+
+.liu-home-divider .liu-top-marquee-group {
+  font-size: 23px;
+}
+
+/* ========== 联名系列 ========== */
+.liu-home-collab {
+  margin-top: 56px;
+}
+
+.liu-home-collab-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.liu-home-collab-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 18px;
+  border: 1px solid var(--liu-card-border);
+  border-radius: 20px;
+  background: #ffffff;
+  color: var(--liu-text);
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.liu-home-collab-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 22px 40px -28px rgba(0, 0, 0, 0.5);
+}
+
+.liu-home-collab-img {
+  flex-shrink: 0;
+  width: 44%;
+  aspect-ratio: 1 / 1;
+  border-radius: 14px;
+  object-fit: cover;
+}
+
+.liu-home-collab-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.liu-home-collab-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: #FDF1D6;
+  color: #8A5A18;
+  font-size: 11.5px;
+  letter-spacing: 0.5px;
+}
+
+.liu-home-collab-name {
+  margin-top: 10px;
+  font-family: Georgia, "Songti SC", "STSong", serif;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.liu-home-collab-desc {
+  margin-top: 8px;
+  color: var(--liu-text-dim);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.liu-home-collab-price {
+  display: inline-block;
+  margin-top: 14px;
+  color: #1B1B1B;
+  font-family: Georgia, serif;
+  font-size: 20px;
+}
+
+/* ========== MORE 更多 ========== */
+.liu-home-more {
+  position: relative;
+  display: block;
+  margin-top: 64px;
+  overflow: hidden;
+  border-radius: 24px;
+  text-decoration: none;
+}
+
+.liu-home-more-img {
+  display: block;
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+}
+
+.liu-home-more-mask {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, rgba(20, 15, 10, 0.56) 0%, rgba(20, 15, 10, 0.04) 68%);
+}
+
+.liu-home-more-card {
+  position: absolute;
+  bottom: 44px;
+  left: 52px;
+  width: 310px;
+  padding: 28px 26px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.93);
+  color: #1B1B1B;
+  transition: transform 0.3s ease;
+}
+
+.liu-home-more:hover .liu-home-more-card {
+  transform: translateY(-4px);
+}
+
+.liu-home-more-en {
+  color: var(--liu-text-dim);
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.liu-home-more-title {
+  margin-top: 6px;
+  font-family: Georgia, "Songti SC", "STSong", serif;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.liu-home-more-desc {
+  margin-top: 8px;
+  color: var(--liu-text-dim);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.liu-home-more-link {
+  display: inline-block;
+  margin-top: 14px;
+  padding-bottom: 2px;
+  border-bottom: 1px solid #1B1B1B;
+  font-size: 13px;
+}
+
 @media (max-width: 1000px) {
   .liu-home-feature {
     grid-template-columns: repeat(2, 1fr);
-  }
-
-  .liu-home-nav {
-    gap: 16px;
-  }
-
-  .liu-home-brand-en {
-    font-size: 30px;
-  }
-
-  .liu-home-brand-cn {
-    font-size: 22px;
   }
 
   .liu-story {
@@ -631,32 +561,13 @@ body.liu-home-page {
   .liu-home-promo {
     grid-template-columns: 1fr;
   }
+
+  .liu-home-collab-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 720px) {
-  .liu-home-main {
-    padding-top: 150px;
-  }
-
-  .liu-home-header-inner {
-    height: 76px;
-  }
-
-  .liu-home-band {
-    gap: 16px;
-    height: 48px;
-  }
-
-  .liu-home-marquee {
-    display: none;
-  }
-
-  .liu-home-search {
-    width: 100%;
-    padding-left: 0;
-    border-left: none;
-  }
-
   .liu-banner {
     height: 420px;
   }
@@ -685,5 +596,16 @@ body.liu-home-page {
 
   .liu-home-feature {
     grid-template-columns: 1fr;
+  }
+
+  .liu-home-more-img {
+    height: 320px;
+  }
+
+  .liu-home-more-card {
+    right: 20px;
+    bottom: 20px;
+    left: 20px;
+    width: auto;
   }
 }

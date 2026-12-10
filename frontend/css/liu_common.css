@@ -5,20 +5,20 @@
  */
 
 :root {
-  --liu-cream: #FBF6EE;
-  --liu-cream-deep: #F3E8D6;
+  --liu-cream: #EFEDE9;
+  --liu-cream-deep: #E6E3DD;
   --liu-brown: #8B5E3C;
   --liu-brown-deep: #6E4527;
-  --liu-caramel: #D98E48;
-  --liu-text: #3B2A20;
-  --liu-text-dim: #8A7466;
-  --liu-card-bg: #FFFDF8;
-  --liu-card-border: rgba(139, 94, 60, 0.16);
-  --liu-shadow: 0 12px 30px -18px rgba(107, 69, 39, 0.45);
+  --liu-caramel: #B4763A;
+  --liu-text: #211D18;
+  --liu-text-dim: #7D766D;
+  --liu-card-bg: #FFFFFF;
+  --liu-card-border: rgba(27, 27, 27, 0.1);
+  --liu-shadow: 0 12px 30px -24px rgba(0, 0, 0, 0.25);
   /* 兼容数据库页原有样式变量 */
   --liu-accent: #8B5E3C;
   --liu-accent-2: #D98E48;
-  --liu-bg: #FBF6EE;
+  --liu-bg: #EFEDE9;
 }
 
 * {
@@ -33,10 +33,7 @@ body {
 }
 
 body {
-  background:
-    radial-gradient(900px 520px at 8% -10%, rgba(217, 142, 72, 0.12) 0%, transparent 60%),
-    radial-gradient(760px 480px at 96% 4%, rgba(139, 94, 60, 0.08) 0%, transparent 58%),
-    var(--liu-cream);
+  background: var(--liu-cream);
   color: var(--liu-text);
   font-family: "PingFang SC", "Microsoft YaHei", "Segoe UI", system-ui, sans-serif;
   font-size: 14px;
@@ -234,14 +231,15 @@ img {
 }
 
 .liu-btn-primary {
-  background: linear-gradient(120deg, var(--liu-brown), var(--liu-caramel));
+  background: #1B1B1B;
   color: #ffffff;
-  box-shadow: 0 10px 22px -14px rgba(139, 94, 60, 0.95);
+  box-shadow: 0 10px 22px -16px rgba(0, 0, 0, 0.7);
 }
 
 .liu-btn-primary:hover {
+  background: #33302B;
   transform: translateY(-2px);
-  box-shadow: 0 16px 28px -14px rgba(139, 94, 60, 1);
+  box-shadow: 0 16px 28px -18px rgba(0, 0, 0, 0.7);
 }
 
 .liu-btn-ghost {
@@ -290,7 +288,7 @@ img {
   width: 1200px;
   max-width: calc(100% - 40px);
   margin: 0 auto;
-  padding: 104px 0 50px;
+  padding: 176px 0 50px;
 }
 
 .liu-page-head {
@@ -335,10 +333,10 @@ img {
   content: "";
   display: block;
   width: 46px;
-  height: 3px;
-  margin-top: 8px;
-  border-radius: 3px;
-  background: linear-gradient(90deg, var(--liu-brown), var(--liu-caramel));
+  height: 2px;
+  margin-top: 10px;
+  border-radius: 2px;
+  background: #1B1B1B;
 }
 
 .liu-section-sub {
@@ -680,8 +678,8 @@ img {
   position: relative;
   z-index: 1;
   margin-top: 70px;
-  background: #4A3222;
-  color: #EADFCF;
+  background: #1B1B1B;
+  color: #E6E2DB;
 }
 
 .liu-footer-inner {
@@ -904,5 +902,325 @@ img {
 
   .liu-cate-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ========== 好利来式页头（全站共用） ========== */
+.liu-top-header {
+  background: rgba(239, 237, 233, 0.97);
+  border-bottom: 1px solid rgba(27, 27, 27, 0.08);
+}
+
+.liu-progress {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 101;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #E7A2A8, #B4763A);
+  transition: width 0.1s linear;
+}
+
+.liu-top-inner {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  width: 1200px;
+  max-width: calc(100% - 40px);
+  height: 96px;
+  margin: 0 auto;
+}
+
+.liu-top-brand {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 12px;
+  flex-shrink: 0;
+  color: #1B1B1B;
+  text-decoration: none;
+}
+
+.liu-top-brand-en {
+  font-family: "Helvetica Neue", Arial, "Microsoft YaHei", sans-serif;
+  font-size: 36px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -1.5px;
+}
+
+.liu-top-brand-cn {
+  font-family: "Songti SC", "STSong", "SimSun", serif;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.liu-top-nav {
+  gap: 28px;
+  margin-left: auto;
+}
+
+.liu-top-header .liu-nav-link {
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  color: #1B1B1B;
+}
+
+.liu-top-header .liu-nav-link:hover {
+  background: none;
+}
+
+.liu-top-header .liu-nav-link.liu-active::after {
+  content: none;
+}
+
+.liu-top-nav-item {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 4px 0 5px !important;
+  border-bottom: 2px solid transparent;
+  color: #1B1B1B;
+  text-decoration: none;
+  transition: border-color 0.3s ease;
+}
+
+.liu-top-nav-en {
+  color: #1B1B1B;
+  font-size: 11px;
+  letter-spacing: 1.2px;
+}
+
+.liu-top-nav-cn {
+  color: #1B1B1B;
+  font-size: 13.5px;
+  letter-spacing: 1px;
+}
+
+.liu-top-nav-item:hover .liu-top-nav-en,
+.liu-top-nav-item:hover .liu-top-nav-cn {
+  color: #B4763A;
+}
+
+.liu-top-nav-item.liu-active {
+  border-bottom-color: #1B1B1B;
+}
+
+.liu-top-nav-item.liu-active .liu-top-nav-cn {
+  font-weight: 600;
+}
+
+.liu-top-nav-static {
+  cursor: default;
+}
+
+.liu-top-caret {
+  display: inline-block;
+  margin-left: 4px;
+  border-top: 5px solid #1B1B1B;
+  border-right: 4px solid transparent;
+  border-left: 4px solid transparent;
+  vertical-align: middle;
+}
+
+.liu-top-header .liu-header-auth {
+  margin-left: 22px;
+}
+
+.liu-top-header .liu-header-auth .liu-btn {
+  padding: 0 6px;
+  border: none;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: #1B1B1B;
+  font-size: 13px;
+}
+
+.liu-top-header .liu-header-auth .liu-btn:hover {
+  color: #B4763A;
+  transform: none;
+  box-shadow: none;
+}
+
+.liu-top-header .liu-header-user {
+  color: #1B1B1B;
+  font-size: 12.5px;
+}
+
+.liu-top-band {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+  width: 1200px;
+  max-width: calc(100% - 40px);
+  height: 56px;
+  margin: 0 auto;
+  border-top: 1px solid rgba(27, 27, 27, 0.16);
+  border-bottom: 1px solid rgba(27, 27, 27, 0.16);
+}
+
+.liu-top-marquee {
+  flex: 1;
+  overflow: hidden;
+}
+
+.liu-top-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: liuTopMarquee 32s linear infinite;
+}
+
+.liu-top-marquee-group {
+  display: inline-flex;
+  gap: 44px;
+  padding-right: 44px;
+  color: #1B1B1B;
+  font-family: Georgia, "Songti SC", "STSong", serif;
+  font-size: 20px;
+  letter-spacing: 3px;
+  white-space: nowrap;
+}
+
+@keyframes liuTopMarquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.liu-top-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 340px;
+  padding-left: 20px;
+  border-left: 1px solid rgba(27, 27, 27, 0.16);
+}
+
+.liu-top-search .liu-icon {
+  color: #1B1B1B;
+  font-size: 18px;
+}
+
+.liu-top-search-input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  background: transparent;
+  color: #1B1B1B;
+  font-family: inherit;
+  font-size: 13.5px;
+  outline: none;
+}
+
+.liu-top-search-input::placeholder {
+  color: #8F8B84;
+}
+
+.liu-top-search-btn {
+  padding: 5px 15px;
+  border: 1px solid #1B1B1B;
+  border-radius: 999px;
+  background: transparent;
+  color: #1B1B1B;
+  font-family: inherit;
+  font-size: 12.5px;
+  cursor: pointer;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.liu-top-search-btn:hover {
+  background: #1B1B1B;
+  color: #FFFFFF;
+}
+
+@media (max-width: 1000px) {
+  .liu-top-brand-en {
+    font-size: 30px;
+  }
+
+  .liu-top-brand-cn {
+    font-size: 22px;
+  }
+
+  .liu-top-nav {
+    gap: 16px;
+  }
+}
+
+@media (max-width: 900px) {
+  .liu-top-marquee {
+    display: none;
+  }
+
+  .liu-top-search {
+    width: 100%;
+    padding-left: 0;
+    border-left: none;
+  }
+}
+
+@media (max-width: 820px) {
+  .liu-top-inner {
+    flex-wrap: wrap;
+    height: auto;
+    padding: 12px 0;
+    gap: 10px;
+  }
+
+  .liu-top-nav {
+    order: 3;
+    width: 100%;
+    margin-left: 0;
+    gap: 20px;
+    overflow-x: auto;
+  }
+
+  .liu-main {
+    padding-top: 200px;
+  }
+}
+
+@media (max-width: 1120px) {
+  .liu-top-inner {
+    gap: 18px;
+  }
+
+  .liu-top-brand-en {
+    font-size: 27px;
+  }
+
+  .liu-top-brand-cn {
+    font-size: 20px;
+  }
+
+  .liu-top-nav {
+    gap: 12px;
+  }
+
+  .liu-top-nav-en {
+    font-size: 10px;
+    letter-spacing: 0.6px;
+  }
+
+  .liu-top-nav-cn {
+    font-size: 12px;
+    letter-spacing: 0;
+  }
+
+  .liu-top-header .liu-header-auth {
+    margin-left: 10px;
+  }
+
+  .liu-top-header .liu-header-auth .liu-btn {
+    padding: 0 4px;
+    font-size: 12px;
   }
 }

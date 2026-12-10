@@ -16,57 +16,66 @@
 <body class="liu-home-page">
   <canvas id="liuBgCanvas" class="liu-bg-canvas"></canvas>
 
-  <header class="liu-header liu-home-header" id="liuHeader">
-    <div class="liu-header-inner liu-home-header-inner">
-      <a class="liu-home-brand" href="./index.html">
-        <span class="liu-home-brand-en">MAIXIANG</span>
-        <span class="liu-home-brand-cn">麦香面包房</span>
+  <header class="liu-header liu-top-header" id="liuHeader">
+    <div class="liu-progress" id="liuProgressBar"></div>
+    <div class="liu-top-inner">
+      <a class="liu-top-brand" href="./index.html">
+        <span class="liu-top-brand-en">MAIXIANG</span>
+        <span class="liu-top-brand-cn">麦香面包房</span>
       </a>
-      <nav class="liu-nav-links liu-home-nav">
-        <a class="liu-nav-link liu-home-nav-item" href="./index.html">
-          <span class="liu-home-nav-en">HOME</span>
-          <span class="liu-home-nav-cn">首页</span>
+      <nav class="liu-nav-links liu-top-nav">
+        <a class="liu-nav-link liu-top-nav-item" href="./index.html">
+          <span class="liu-top-nav-en">HOME</span>
+          <span class="liu-top-nav-cn">首页</span>
         </a>
-        <a class="liu-nav-link liu-home-nav-item" href="./list.html">
-          <span class="liu-home-nav-en">PRODUCTS</span>
-          <span class="liu-home-nav-cn">全部产品</span>
+        <a class="liu-nav-link liu-top-nav-item" href="./list.html">
+          <span class="liu-top-nav-en">PRODUCTS</span>
+          <span class="liu-top-nav-cn">全部产品</span>
         </a>
-        <a class="liu-nav-link liu-home-nav-item" href="./about.html">
-          <span class="liu-home-nav-en">CLASS</span>
-          <span class="liu-home-nav-cn">烘焙课堂</span>
+        <a class="liu-nav-link liu-top-nav-item" href="./list.html?categoryId=10">
+          <span class="liu-top-nav-en">CAKES</span>
+          <span class="liu-top-nav-cn">蛋糕系列</span>
         </a>
-        <a class="liu-nav-link liu-home-nav-item" href="./search.html">
-          <span class="liu-home-nav-en">SEARCH</span>
-          <span class="liu-home-nav-cn">搜索</span>
+        <a class="liu-nav-link liu-top-nav-item" href="./list.html?categoryId=11">
+          <span class="liu-top-nav-en">PASTRY</span>
+          <span class="liu-top-nav-cn">零食糕点</span>
         </a>
-        <a class="liu-nav-link liu-home-nav-item" href="./profile.html">
-          <span class="liu-home-nav-en">MINE</span>
-          <span class="liu-home-nav-cn">我的</span>
+        <a class="liu-nav-link liu-top-nav-item" href="./about.html">
+          <span class="liu-top-nav-en">CLASS</span>
+          <span class="liu-top-nav-cn">烘焙课堂</span>
         </a>
-        <span class="liu-home-nav-item liu-home-nav-static">
-          <span class="liu-home-nav-en">CITY</span>
-          <span class="liu-home-nav-cn">大连市<i class="liu-home-nav-caret"></i></span>
+        <a class="liu-nav-link liu-top-nav-item" href="./search.html">
+          <span class="liu-top-nav-en">SEARCH</span>
+          <span class="liu-top-nav-cn">搜索</span>
+        </a>
+        <a class="liu-nav-link liu-top-nav-item" href="./profile.html">
+          <span class="liu-top-nav-en">MINE</span>
+          <span class="liu-top-nav-cn">我的</span>
+        </a>
+        <span class="liu-top-nav-item liu-top-nav-static">
+          <span class="liu-top-nav-en">CITY</span>
+          <span class="liu-top-nav-cn">大连市<i class="liu-top-caret"></i></span>
         </span>
       </nav>
       <div class="liu-header-auth" id="liuHeaderAuth"></div>
     </div>
-    <div class="liu-home-band">
-      <div class="liu-home-marquee" aria-hidden="true">
-        <div class="liu-home-marquee-track">
-          <span class="liu-home-marquee-group">
+    <div class="liu-top-band">
+      <div class="liu-top-marquee" aria-hidden="true">
+        <div class="liu-top-marquee-track">
+          <span class="liu-top-marquee-group">
             <span>麦香面包房 *</span><span>MAIXIANG BAKERY *</span><span>麦香面包房 *</span>
             <span>MAIXIANG BAKERY *</span><span>麦香面包房 *</span><span>MAIXIANG BAKERY *</span>
           </span>
-          <span class="liu-home-marquee-group">
+          <span class="liu-top-marquee-group">
             <span>麦香面包房 *</span><span>MAIXIANG BAKERY *</span><span>麦香面包房 *</span>
             <span>MAIXIANG BAKERY *</span><span>麦香面包房 *</span><span>MAIXIANG BAKERY *</span>
           </span>
         </div>
       </div>
-      <form class="liu-home-search" id="liuHomeSearchForm" action="./search.html" method="get">
+      <form class="liu-top-search" action="./search.html" method="get">
         <svg class="liu-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="./fonts/liu-icons.svg#liu-icon-search"></use></svg>
-        <input class="liu-home-search-input" id="liuHomeSearchInput" type="text" name="kw" placeholder="搜索面包 / 原料 / 口味" autocomplete="off">
-        <button class="liu-home-search-btn" type="submit">搜索</button>
+        <input class="liu-top-search-input" type="text" name="kw" placeholder="搜索面包 / 原料 / 口味" autocomplete="off">
+        <button class="liu-top-search-btn" type="submit">搜索</button>
       </form>
     </div>
   </header>
@@ -116,25 +125,70 @@
       </div>
     </section>
 
+    <div class="liu-home-divider" aria-hidden="true">
+      <div class="liu-top-marquee-track">
+        <span class="liu-top-marquee-group">
+          <span>麦香面包房 *</span><span>MAIXIANG BAKERY *</span><span>麦香面包房 *</span>
+          <span>MAIXIANG BAKERY *</span><span>麦香面包房 *</span><span>MAIXIANG BAKERY *</span>
+        </span>
+        <span class="liu-top-marquee-group">
+          <span>麦香面包房 *</span><span>MAIXIANG BAKERY *</span><span>麦香面包房 *</span>
+          <span>MAIXIANG BAKERY *</span><span>麦香面包房 *</span><span>MAIXIANG BAKERY *</span>
+        </span>
+      </div>
+    </div>
+
     <section class="liu-home-promo" aria-label="系列推荐">
-      <a class="liu-home-promo-card liu-home-promo-warm" href="./list.html?categoryId=1">
+      <a class="liu-home-promo-card liu-home-promo-warm" href="./list.html?categoryId=10">
+        <span class="liu-home-promo-badge">CAKES</span>
         <div class="liu-home-promo-text">
-          <p class="liu-home-promo-tag">WEEKLY BAKED · 本周现烤</p>
-          <h2 class="liu-home-promo-title">经典可颂系列</h2>
-          <p class="liu-home-promo-desc">27 层黄油酥皮，低温折叠，出炉即可听见酥脆的声音。</p>
+          <p class="liu-home-promo-tag">BIRTHDAY &amp; DAILY · 生日与日常</p>
+          <h2 class="liu-home-promo-title">蛋糕系列</h2>
+          <p class="liu-home-promo-desc">草莓奶油、巧克力慕斯、巴斯克芝士，为每个值得庆祝的日子准备。</p>
           <span class="liu-home-promo-more">查看系列 →</span>
         </div>
-        <img class="liu-home-promo-img" src="./images/product-1.jpg" alt="经典可颂系列">
+        <img class="liu-home-promo-img" src="./images/product-11.jpg" alt="蛋糕系列">
       </a>
-      <a class="liu-home-promo-card liu-home-promo-cool" href="./list.html?categoryId=3">
+      <a class="liu-home-promo-card liu-home-promo-cool" href="./list.html?categoryId=11">
+        <span class="liu-home-promo-badge">PASTRY</span>
         <div class="liu-home-promo-text">
-          <p class="liu-home-promo-tag">SOFT &amp; FLUFFY · 绵软拉丝</p>
-          <h2 class="liu-home-promo-title">日式吐司系列</h2>
-          <p class="liu-home-promo-desc">汤种低温发酵，组织细腻拉丝，直接撕着吃也很香。</p>
+          <p class="liu-home-promo-tag">TEA TIME · 下午茶</p>
+          <h2 class="liu-home-promo-title">零食糕点</h2>
+          <p class="liu-home-promo-desc">黄油曲奇、蝴蝶酥、蛋挞与泡芙，配一杯茶刚刚好。</p>
           <span class="liu-home-promo-more">查看系列 →</span>
         </div>
-        <img class="liu-home-promo-img" src="./images/product-4.jpg" alt="日式吐司系列">
+        <img class="liu-home-promo-img" src="./images/product-16.jpg" alt="零食糕点">
       </a>
+    </section>
+
+    <section class="liu-section liu-home-collab">
+      <div class="liu-section-head">
+        <div>
+          <h2 class="liu-section-title">联名系列</h2>
+          <p class="liu-section-sub">和喜欢的小可爱一起，把面包做成礼物</p>
+        </div>
+        <a class="liu-section-more" href="./list.html?categoryId=12">查看联名 →</a>
+      </div>
+      <div class="liu-home-collab-grid">
+        <a class="liu-home-collab-card" href="./detail.html?id=23">
+          <img class="liu-home-collab-img" src="./images/product-21.jpg" alt="自嘲熊联名礼盒">
+          <div class="liu-home-collab-info">
+            <span class="liu-home-collab-badge">自嘲熊联名</span>
+            <h3 class="liu-home-collab-name">自嘲熊联名礼盒</h3>
+            <p class="liu-home-collab-desc">曲奇与玛德琳的限定组合，抱着盒子先笑一个。</p>
+            <span class="liu-home-collab-price">￥128</span>
+          </div>
+        </a>
+        <a class="liu-home-collab-card" href="./detail.html?id=24">
+          <img class="liu-home-collab-img" src="./images/product-22.jpg" alt="Pingu 联名曲奇">
+          <div class="liu-home-collab-info">
+            <span class="liu-home-collab-badge">Pingu 联名</span>
+            <h3 class="liu-home-collab-name">Pingu 联名曲奇</h3>
+            <p class="liu-home-collab-desc">蓝色企鹅铁盒装着黄油曲奇，吃完盒子还能收藏。</p>
+            <span class="liu-home-collab-price">￥88</span>
+          </div>
+        </a>
+      </div>
     </section>
 
     <section class="liu-home-feature">
@@ -230,6 +284,17 @@
         </div>
       </div>
     </section>
+
+    <a class="liu-home-more" href="./list.html">
+      <img class="liu-home-more-img" src="./images/banner-3.jpg" alt="更多面包与甜点">
+      <span class="liu-home-more-mask"></span>
+      <div class="liu-home-more-card">
+        <span class="liu-home-more-en">MORE</span>
+        <h2 class="liu-home-more-title">更多</h2>
+        <p class="liu-home-more-desc">面包、蛋糕、零食糕点与联名礼盒，36 款产品等你慢慢挑。</p>
+        <span class="liu-home-more-link">查看全部产品 →</span>
+      </div>
+    </a>
   </main>
 
   <footer class="liu-footer">

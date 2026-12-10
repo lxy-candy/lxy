@@ -234,6 +234,7 @@
   function liuBindScroll() {
     var liuHeader = document.getElementById('liuHeader');
     var liuBackTop = document.getElementById('liuBackTop');
+    var liuProgress = document.getElementById('liuProgressBar');
 
     function liuHandleScroll() {
       var liuTop = window.pageYOffset || document.documentElement.scrollTop || 0;
@@ -243,6 +244,11 @@
       }
       if (liuBackTop) {
         liuBackTop.classList.toggle('liu-show', liuTop > 320);
+      }
+      if (liuProgress) {
+        var liuScrollable = document.documentElement.scrollHeight - window.innerHeight;
+        var liuPercent = liuScrollable > 0 ? (liuTop / liuScrollable) * 100 : 0;
+        liuProgress.style.width = Math.min(100, Math.max(0, liuPercent)) + '%';
       }
     }
 

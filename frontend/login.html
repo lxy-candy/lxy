@@ -16,22 +16,37 @@
 <body>
   <canvas id="liuBgCanvas" class="liu-bg-canvas"></canvas>
 
-  <header class="liu-header" id="liuHeader">
-    <div class="liu-header-inner">
-      <a class="liu-logo" href="./index.html">
-        <span class="liu-logo-badge">
-          <svg class="liu-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="./fonts/liu-icons.svg#liu-icon-bread"></use></svg>
-        </span>
-        <span class="liu-logo-text">麦香面包房</span>
+  <header class="liu-header liu-top-header" id="liuHeader">
+    <div class="liu-progress" id="liuProgressBar"></div>
+    <div class="liu-top-inner">
+      <a class="liu-top-brand" href="./index.html">
+        <span class="liu-top-brand-en">MAIXIANG</span>
+        <span class="liu-top-brand-cn">麦香面包房</span>
       </a>
-      <nav class="liu-nav-links">
-        <a class="liu-nav-link" href="./index.html">首页</a>
-        <a class="liu-nav-link" href="./list.html">全部产品</a>
-        <a class="liu-nav-link" href="./about.html">烘焙课堂</a>
-        <a class="liu-nav-link" href="./search.html">搜索</a>
-        <a class="liu-nav-link" href="./profile.html">个人中心</a>
+      <nav class="liu-nav-links liu-top-nav">
+        <a class="liu-nav-link liu-top-nav-item" href="./index.html"><span class="liu-top-nav-en">HOME</span><span class="liu-top-nav-cn">首页</span></a>
+        <a class="liu-nav-link liu-top-nav-item" href="./list.html"><span class="liu-top-nav-en">PRODUCTS</span><span class="liu-top-nav-cn">全部产品</span></a>
+        <a class="liu-nav-link liu-top-nav-item" href="./list.html?categoryId=10"><span class="liu-top-nav-en">CAKES</span><span class="liu-top-nav-cn">蛋糕系列</span></a>
+        <a class="liu-nav-link liu-top-nav-item" href="./list.html?categoryId=11"><span class="liu-top-nav-en">PASTRY</span><span class="liu-top-nav-cn">零食糕点</span></a>
+        <a class="liu-nav-link liu-top-nav-item" href="./about.html"><span class="liu-top-nav-en">CLASS</span><span class="liu-top-nav-cn">烘焙课堂</span></a>
+        <a class="liu-nav-link liu-top-nav-item" href="./search.html"><span class="liu-top-nav-en">SEARCH</span><span class="liu-top-nav-cn">搜索</span></a>
+        <a class="liu-nav-link liu-top-nav-item" href="./profile.html"><span class="liu-top-nav-en">MINE</span><span class="liu-top-nav-cn">我的</span></a>
+        <span class="liu-top-nav-item liu-top-nav-static"><span class="liu-top-nav-en">CITY</span><span class="liu-top-nav-cn">大连市<i class="liu-top-caret"></i></span></span>
       </nav>
       <div class="liu-header-auth" id="liuHeaderAuth"></div>
+    </div>
+    <div class="liu-top-band">
+      <div class="liu-top-marquee" aria-hidden="true">
+        <div class="liu-top-marquee-track">
+          <span class="liu-top-marquee-group"><span>麦香面包房 *</span><span>MAIXIANG BAKERY *</span><span>麦香面包房 *</span><span>MAIXIANG BAKERY *</span><span>麦香面包房 *</span><span>MAIXIANG BAKERY *</span></span>
+          <span class="liu-top-marquee-group"><span>麦香面包房 *</span><span>MAIXIANG BAKERY *</span><span>麦香面包房 *</span><span>MAIXIANG BAKERY *</span><span>麦香面包房 *</span><span>MAIXIANG BAKERY *</span></span>
+        </div>
+      </div>
+      <form class="liu-top-search" action="./search.html" method="get">
+        <svg class="liu-icon" viewBox="0 0 24 24" aria-hidden="true"><use href="./fonts/liu-icons.svg#liu-icon-search"></use></svg>
+        <input class="liu-top-search-input" type="text" name="kw" placeholder="搜索面包 / 原料 / 口味" autocomplete="off">
+        <button class="liu-top-search-btn" type="submit">搜索</button>
+      </form>
     </div>
   </header>
 
